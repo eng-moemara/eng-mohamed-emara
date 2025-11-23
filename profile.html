@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ENG Mohamed Osama Emara | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of ENG Mohamed Osama Emara – IT specialist, media buyer, photographer and video editor." />
+  <!-- Icons (for social / UI icons) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+  <style>
+    :root {
+      --bg: #050608;
+      --bg-elevated: #0f1118;
+      --bg-soft: #121520;
+      --accent: #1e90ff;
+      --accent-soft: rgba(30, 144, 255, 0.2);
+      --accent-strong: #3aa8ff;
+      --text: #f5f5f5;
+      --muted: #a0a3b1;
+      --border: rgba(255, 255, 255, 0.07);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.7);
+      --transition-fast: 0.22s ease-out;
+      --transition-med: 0.35s ease-out;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+      background:
+        radial-gradient(circle at top, #1c2840 0, #050608 50%, #020106 90%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .page {
+      min-height: 100vh;
+    }
+
+    /* Header / nav */
+    .header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 6vw;
+      gap: 24px;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(
+        to bottom,
+        rgba(3, 5, 10, 0.92),
+        rgba(3, 5, 10, 0.7),
+        transparent
+      );
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 0, #3aa8ff, #1e90ff);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.06em;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12),
+        0 15px 30px rgba(0, 0, 0, 0.8);
+      flex-shrink: 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .nav-link {
+      position: relative;
+      text-decoration: none;
+      color: var(--muted);
+      padding: 4px 0;
+      transition: color var(--transition-fast);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+      transition: width var(--transition-med);
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+    }
+
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(10, 12, 20, 0.85);
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      cursor: pointer;
+      transition: background var(--transition-fast), border-color var(--transition-fast),
+        transform var(--transition-fast);
+    }
+
+    .nav-toggle span {
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: #ffffff;
+      transition: transform var(--transition-fast), opacity var(--transition-fast),
+        width var(--transition-fast);
+    }
+
+    body.nav-open .nav-toggle span:nth-child(1) {
+      transform: translateY(3.5px) rotate(45deg);
+      width: 20px;
+    }
+
+    body.nav-open .nav-toggle span:nth-child(2) {
+      opacity: 0;
+    }
+
+    body.nav-open .nav-toggle span:nth-child(3) {
+      transform: translateY(-3.5px) rotate(-45deg);
+      width: 20px;
+    }
+
+    .nav-toggle:hover {
+      border-color: rgba(255, 255, 255, 0.18);
+      transform: translateY(-1px);
+    }
+
+    /* Sections */
+    main {
+      padding-top: 88px;
+    }
+
+    .section {
+      padding: 90px 6vw;
+    }
+
+    .section-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 42px;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-strong);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.9rem, 2.4vw, 2.4rem);
+      font-weight: 650;
+      margin-bottom: 8px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: 110px;
+      padding-bottom: 110px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+      align-items: center;
+      gap: 56px;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-strong);
+      margin-bottom: 14px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 4vw, 3.2rem);
+      line-height: 1.1;
+      margin-bottom: 14px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, var(--accent-strong), #ffffff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-typing {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .hero-typing span {
+      color: var(--accent-strong);
+      font-weight: 500;
+    }
+
+    .hero-typing .cursor {
+      display: inline-block;
+      width: 1px;
+      height: 1.1em;
+      background: var(--accent-strong);
+      margin-left: 3px;
+      animation: blink 1s steps(2, start) infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .hero-text {
+      color: var(--muted);
+      max-width: 520px;
+      margin-bottom: 18px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 26px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .hero-meta i {
+      font-size: 0.9rem;
+      color: var(--accent-strong);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 0.92rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background var(--transition-fast), color var(--transition-fast),
+        transform var(--transition-fast), box-shadow var(--transition-fast),
+        border-color var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(120deg, var(--accent), var(--accent-strong));
+      color: #ffffff;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.6);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.85);
+    }
+
+    .btn-outline {
+      border-color: var(--accent-soft);
+      background: rgba(12, 14, 24, 0.8);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-strong);
+      background: rgba(18, 22, 36, 0.95);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      border-color: rgba(255, 255, 255, 0.06);
+      background: rgba(6, 6, 10, 0.6);
+      color: var(--muted);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(16, 18, 26, 0.95);
+      color: var(--text);
+      transform: translateY(-2px);
+    }
+
+    .hero-social {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .social-link {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: radial-gradient(circle at 20% 0, rgba(58, 168, 255, 0.3), rgba(7, 9, 16, 0.95));
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: transform var(--transition-fast), border-color var(--transition-fast),
+        color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .social-link:hover {
+      transform: translateY(-2px) scale(1.03);
+      border-color: var(--accent-strong);
+      color: #ffffff;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.8);
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top, #263c6c, #070910);
+      border-radius: 28px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: var(--shadow-soft);
+      max-width: 380px;
+      margin-left: auto;
+    }
+
+    .hero-photo-shell {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: #000;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-photo-shell img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero-photo-glow {
+      position: absolute;
+      inset: auto -40% -45%;
+      height: 60%;
+      background: radial-gradient(circle at 50% 110%, rgba(30, 144, 255, 0.75), transparent 55%);
+      opacity: 0.65;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 26px;
+      left: -18px;
+      padding: 10px 14px;
+      border-radius: 18px;
+      background: rgba(4, 8, 20, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--muted);
+      font-size: 0.8rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.85);
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .hero-badge-pill {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(13, 110, 253, 0.2);
+      color: var(--accent-strong);
+      font-weight: 500;
+    }
+
+    .hero-badge i {
+      color: var(--accent-strong);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
+      gap: 54px;
+      align-items: flex-start;
+    }
+
+    .about-text-main {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .about-text-main strong {
+      color: #ffffff;
+      font-weight: 500;
+    }
+
+    .about-list {
+      list-style: none;
+      margin-top: 12px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .about-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .about-list i {
+      font-size: 0.85rem;
+      color: var(--accent-strong);
+      margin-top: 3px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, rgba(15, 20, 32, 0.9), rgba(7, 9, 15, 0.95));
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.75);
+    }
+
+    .stat-number {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .stat-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(30, 144, 255, 0.14);
+      color: var(--accent-strong);
+      font-size: 0.78rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    /* Skills */
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .pill {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      background: rgba(11, 14, 24, 0.9);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .chip-primary {
+      background: rgba(30, 144, 255, 0.14);
+      color: var(--accent-strong);
+      border-color: rgba(30, 144, 255, 0.4);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: radial-gradient(circle at top, #202842, #070910);
+      border-radius: var(--radius-lg);
+      padding: 20px 20px 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+      transition: transform var(--transition-med), box-shadow var(--transition-med),
+        border-color var(--transition-med), background var(--transition-med);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at top left, rgba(58, 168, 255, 0.18), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(14, 18, 32, 0.95), transparent 55%);
+      opacity: 0;
+      transition: opacity var(--transition-med);
+      pointer-events: none;
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card:hover {
+      border-color: rgba(118, 180, 255, 0.7);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.9);
+      background: radial-gradient(circle at top, #263258, #05060a);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      z-index: 1;
+      position: relative;
+    }
+
+    .card-title {
+      font-size: 1.02rem;
+      font-weight: 600;
+    }
+
+    .card-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(10, 12, 20, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--accent-strong);
+      font-size: 0.95rem;
+    }
+
+    .card-body {
+      color: var(--muted);
+      font-size: 0.9rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-body ul {
+      list-style: none;
+      margin-top: 10px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .card-body li::before {
+      content: "•";
+      margin-right: 6px;
+      color: var(--accent-strong);
+    }
+
+    /* Shared tilt style */
+    [data-tilt] {
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform var(--transition-med), box-shadow var(--transition-med),
+        border-color var(--transition-med), background var(--transition-med);
+    }
+
+    /* Experience */
+    .experience-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .timeline {
+      list-style: none;
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+      padding-left: 22px;
+      display: grid;
+      gap: 26px;
+    }
+
+    .timeline-item {
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -29px;
+      top: 4px;
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      border: 2px solid rgba(11, 18, 30, 0.95);
+      background: radial-gradient(circle at 30% 0, #3aa8ff, #1e90ff);
+      box-shadow: 0 0 0 4px rgba(30, 144, 255, 0.2);
+    }
+
+    .timeline-role {
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .timeline-meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .timeline-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .experience-note {
+      background: var(--bg-soft);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 16px;
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .experience-note strong {
+      color: #ffffff;
+    }
+
+    /* Certifications */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .cert-card {
+      background: radial-gradient(circle at top, #1b2340, #05060a);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.9rem;
+    }
+
+    .cert-name {
+      font-weight: 600;
+    }
+
+    .cert-org {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .cert-date {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .cert-link {
+      margin-top: 12px;
+      font-size: 0.86rem;
+      align-self: flex-start;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      text-decoration: none;
+      color: var(--accent-strong);
+      background: rgba(8, 10, 18, 0.9);
+      transition: border-color var(--transition-fast),
+        background var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .cert-link i {
+      margin-left: 6px;
+      font-size: 0.85rem;
+    }
+
+    .cert-link:hover {
+      border-color: rgba(30, 144, 255, 0.8);
+      background: rgba(20, 24, 38, 0.98);
+      transform: translateY(-1px);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2.4fr) minmax(0, 2.6fr);
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .contact-card {
+      background: radial-gradient(circle at top, #202842, #050609);
+      border-radius: var(--radius-lg);
+      padding: 20px 20px 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.8);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .contact-list {
+      list-style: none;
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .contact-list li {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .contact-list i {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(4, 6, 12, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--accent-strong);
+      flex-shrink: 0;
+    }
+
+    .contact-list span {
+      word-break: break-word;
+    }
+
+    .contact-list a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      color: var(--accent-strong);
+      text-decoration: underline;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .field {
+      display: grid;
+      gap: 4px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .field label {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .field input,
+    .field textarea,
+    .field select {
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(5, 7, 14, 0.96);
+      padding: 10px 11px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color var(--transition-fast),
+        box-shadow var(--transition-fast), background var(--transition-fast),
+        transform var(--transition-fast);
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: rgba(160, 163, 177, 0.7);
+    }
+
+    .field input:focus,
+    .field textarea:focus,
+    .field select:focus {
+      border-color: rgba(30, 144, 255, 0.8);
+      box-shadow: 0 0 0 1px rgba(30, 144, 255, 0.6);
+      transform: translateY(-0.5px);
+      background: rgba(6, 9, 18, 0.98);
+    }
+
+    .field textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-status {
+      font-size: 0.84rem;
+      color: var(--muted);
+      min-height: 18px;
+    }
+
+    .form-status.success {
+      color: #8dd48a;
+    }
+
+    .form-status.error {
+      color: #ff7b7b;
+    }
+
+    /* Scroll-top button */
+    .scroll-top {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: radial-gradient(circle at 20% 0, rgba(58, 168, 255, 0.4), rgba(7, 9, 16, 0.98));
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: opacity var(--transition-fast), transform var(--transition-fast),
+        visibility var(--transition-fast), box-shadow var(--transition-fast);
+      z-index: 10;
+    }
+
+    .scroll-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .scroll-top:hover {
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.9);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      padding: 26px 6vw 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      margin-top: 20px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      background: rgba(3, 6, 12, 0.96);
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-strong);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .skills-grid,
+      .experience-layout,
+      .cert-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-card {
+        margin: 0 auto;
+        max-width: 340px;
+      }
+
+      .about-grid {
+        gap: 32px;
+      }
+
+      .skills-grid {
+        gap: 16px;
+      }
+
+      .cert-grid {
+        gap: 16px;
+      }
+
+      .contact-grid {
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .nav {
+        position: fixed;
+        inset: 72px 16px auto 16px;
+        flex-direction: column;
+        padding: 14px 14px 16px;
+        border-radius: var(--radius-lg);
+        background: rgba(5, 7, 16, 0.98);
+        transform: translateY(-18px);
+        opacity: 0;
+        pointer-events: none;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.95);
+      }
+
+      body.nav-open .nav {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .header {
+        padding-inline: 5vw;
+      }
+
+      .hero {
+        padding-top: 96px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding-inline: 5vw;
+        padding-top: 70px;
+        padding-bottom: 70px;
+      }
+
+      .hero {
+        padding-inline: 5vw;
+        padding-top: 96px;
+        padding-bottom: 86px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .stats-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .skills-grid,
+      .cert-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .field-row {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <img src="profile.jpg" alt="Portrait of ENG Mohamed Osama Emara" />
+  <div class="page">
+    <header class="header">
+      <div class="logo">ENG</div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certs</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-left reveal">
+            <div class="hero-eyebrow">IT • Media Buying • Visual Storytelling</div>
+            <h1 class="hero-title">
+              Hi, I’m <span>ENG Mohamed Osama Emara</span>
+            </h1>
+            <p class="hero-typing">
+              I’m a <span class="typing-role">IT Specialist</span><span class="cursor"></span>
+            </p>
+            <p class="hero-text">
+              I help brands and businesses stay secure, run smoothly and stand out
+              online — combining <strong>solid computer &amp; IT skills</strong> with
+              <strong>data-driven media buying</strong> and
+              <strong>clean photography &amp; video editing</strong>.
+            </p>
+
+            <div class="hero-meta">
+              <span><i class="fa-solid fa-desktop"></i> 4+ years in Computer &amp; IT</span>
+              <span><i class="fa-solid fa-bullseye"></i> 2+ years as Media Buyer</span>
+              <span><i class="fa-solid fa-camera"></i> 2+ years in Photography &amp; Editing</span>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">
+                Let’s Work Together
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="#experience" class="btn btn-outline">
+                View Experience
+                <i class="fa-regular fa-id-card"></i>
+              </a>
+              <!-- Optional: set your own CV file path here -->
+              <a href="ENG_Mohamed_Osama_Emara_CV.pdf" class="btn btn-ghost" download>
+                Download CV
+                <i class="fa-solid fa-download"></i>
+              </a>
+            </div>
+
+            <div class="hero-social">
+              <a href="https://www.facebook.com/eng.os.os.01" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://www.instagram.com/eng_os.os_/?__pwa=1" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://wa.me/201092735323" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper reveal">
+            <div class="hero-card" data-tilt>
+              <div class="hero-photo-shell">
+                <!-- خزن صورتك في نفس فولدر الموقع وسَمّها profile.jpg أو غيّر المسار تحت -->
+                <img src="profile.jpg" alt="Portrait of ENG Mohamed Osama Emara" />
+                <div class="hero-photo-glow" aria-hidden="true"></div>
+              </div>
+              <div class="hero-badge">
+                <span class="hero-badge-pill">
+                  <i class="fa-solid fa-circle-check"></i> Open to work
+                </span>
+                <span>IT, media buying &amp; content creation for brands that care about quality.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="section-inner reveal">
+          <div class="section-header">
+            <div class="section-kicker">About</div>
+            <h2 class="section-title">Who I am &amp; how I work</h2>
+            <p class="section-subtitle">
+              A mix of technical, marketing and creative skills — so you don’t need three different people for one project.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div>
+              <p class="about-text-main">
+                I’m <strong>ENG Mohamed Osama Emara</strong>, an IT enthusiast who grew into
+                digital marketing and content creation. Over the last
+                <strong>4+ years</strong> I’ve built and maintained computers, solved
+                technical issues and supported people with their daily tech problems.
+              </p>
+              <p class="about-text-main">
+                For the past <strong>2+ years</strong>, I’ve also worked as a
+                <strong>media buyer</strong>, running online campaigns and tracking
+                results. In parallel, I’ve spent <strong>2+ years</strong> growing my
+                <strong>photography &amp; video editing</strong> skills — from clean
+                product shots to short social ads.
+              </p>
+
+              <ul class="about-list">
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Comfortable with PC hardware, software, basic networking and cybersecurity concepts.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Understands both sides of ads: creative visuals and performance numbers.</span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  <span>Organized, calm and detail‑oriented — I like clean work and smooth experiences.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="stats-grid">
+              <div class="stat-card" data-tilt>
+                <span class="stat-number">4+ yrs</span>
+                <span class="stat-label">Computer &amp; IT experience</span>
+                <div class="stat-tag">
+                  <i class="fa-solid fa-microchip"></i>
+                  <span>Technical base</span>
+                </div>
+              </div>
+              <div class="stat-card" data-tilt>
+                <span class="stat-number">2+ yrs</span>
+                <span class="stat-label">Media buying &amp; paid ads</span>
+                <div class="stat-tag">
+                  <i class="fa-solid fa-chart-line"></i>
+                  <span>Performance</span>
+                </div>
+              </div>
+              <div class="stat-card" data-tilt>
+                <span class="stat-number">2+ yrs</span>
+                <span class="stat-label">Photography &amp; video editing</span>
+                <div class="stat-tag">
+                  <i class="fa-solid fa-clapperboard"></i>
+                  <span>Visuals</span>
+                </div>
+              </div>
+              <div class="stat-card" data-tilt>
+                <span class="stat-number">3</span>
+                <span class="stat-label">Cisco Networking Academy certificates</span>
+                <div class="stat-tag">
+                  <i class="fa-solid fa-shield-halved"></i>
+                  <span>Verified</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="section-inner reveal">
+          <div class="section-header">
+            <div class="section-kicker">Skills</div>
+            <h2 class="section-title">What I can do for you</h2>
+            <p class="section-subtitle">
+              From keeping systems stable and secure to driving traffic and creating the visuals people actually notice.
+            </p>
+          </div>
+
+          <div class="pill-row">
+            <span class="pill chip-primary">Computer &amp; IT</span>
+            <span class="pill chip-primary">Media Buying</span>
+            <span class="pill chip-primary">Photography &amp; Editing</span>
+            <span class="pill">On‑site &amp; remote work</span>
+            <span class="pill">Arabic &amp; English</span>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card" data-tilt>
+              <div class="card-header">
+                <h3 class="card-title">Computer &amp; IT Support</h3>
+                <div class="card-icon">
+                  <i class="fa-solid fa-computer"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Building, maintaining and troubleshooting PCs so your work stays fast and reliable.
+                </p>
+                <ul>
+                  <li>PC hardware assembly &amp; upgrades</li>
+                  <li>OS installs, drivers &amp; software setup</li>
+                  <li>Basic networking &amp; configuration</li>
+                  <li>Routine maintenance &amp; backups</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card" data-tilt>
+              <div class="card-header">
+                <h3 class="card-title">Cybersecurity Mindset</h3>
+                <div class="card-icon">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Awareness of modern threats and best practices to keep systems and data safer.
+                </p>
+                <ul>
+                  <li>Foundations of cybersecurity &amp; ethical hacking</li>
+                  <li>Secure passwords &amp; access practices</li>
+                  <li>Basic network &amp; endpoint protection</li>
+                  <li>User training &amp; security hygiene tips</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card" data-tilt>
+              <div class="card-header">
+                <h3 class="card-title">Media Buying</h3>
+                <div class="card-icon">
+                  <i class="fa-solid fa-bullhorn"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Planning and managing paid campaigns that focus on real results, not just clicks.
+                </p>
+                <ul>
+                  <li>Audience research &amp; targeting</li>
+                  <li>Ad creative coordination</li>
+                  <li>Budget allocation &amp; scaling</li>
+                  <li>Reporting &amp; performance insights</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card" data-tilt>
+              <div class="card-header">
+                <h3 class="card-title">Photography</h3>
+                <div class="card-icon">
+                  <i class="fa-solid fa-camera"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Clean, sharp images that match your brand — from products to portraits and events.
+                </p>
+                <ul>
+                  <li>Portrait &amp; lifestyle shots</li>
+                  <li>Product &amp; social media content</li>
+                  <li>Lighting &amp; composition</li>
+                  <li>Color correction &amp; basic retouching</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card" data-tilt>
+              <div class="card-header">
+                <h3 class="card-title">Video Editing</h3>
+                <div class="card-icon">
+                  <i class="fa-solid fa-scissors"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Short, engaging edits tailored for social media or ads with clean cuts and pacing.
+                </p>
+                <ul>
+                  <li>Cutting, transitions &amp; timing</li>
+                  <li>Sound, music &amp; basic effects</li>
+                  <li>Reels, short ads &amp; promos</li>
+                  <li>Exporting for different platforms</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="card" data-tilt>
+              <div class="card-header">
+                <h3 class="card-title">Collaboration &amp; Workflow</h3>
+                <div class="card-icon">
+                  <i class="fa-solid fa-people-group"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <p>
+                  Calm communication and clear structure — so projects stay smooth from start to finish.
+                </p>
+                <ul>
+                  <li>Clear reporting &amp; regular updates</li>
+                  <li>Working with marketing &amp; creative teams</li>
+                  <li>Task &amp; file organization</li>
+                  <li>Learning new tools quickly</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="section-inner reveal">
+          <div class="section-header">
+            <div class="section-kicker">Experience</div>
+            <h2 class="section-title">Where my time has gone</h2>
+            <p class="section-subtitle">
+              A quick timeline of how I’ve been using my skills over the last years.
+            </p>
+          </div>
+
+          <div class="experience-layout">
+            <div>
+              <ol class="timeline">
+                <li class="timeline-item">
+                  <div class="timeline-role">Computer &amp; IT Specialist</div>
+                  <div class="timeline-meta">Freelance &amp; personal projects · 2021 – Present</div>
+                  <p class="timeline-desc">
+                    Building and maintaining PCs, installing operating systems and software,
+                    and helping people solve technical problems. Focused on stable, fast and
+                    secure setups that just work.
+                  </p>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-role">Media Buyer</div>
+                  <div class="timeline-meta">Freelance / small businesses · 2023 – Present</div>
+                  <p class="timeline-desc">
+                    Planning and managing online ad campaigns, tracking performance and
+                    helping clients understand what is working. Balancing creative ideas with
+                    real numbers.
+                  </p>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-role">Photographer &amp; Video Editor</div>
+                  <div class="timeline-meta">Freelance &amp; content creation · 2023 – Present</div>
+                  <p class="timeline-desc">
+                    Shooting photos and editing videos for social media, personal branding and
+                    small business campaigns. Always aiming for smooth cuts, clear visuals and
+                    a calm, consistent style.
+                  </p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="experience-note" data-tilt>
+              <strong>How I like to work</strong><br />
+              I enjoy projects where I can use more than one skill — for example, setting up a
+              creator’s PC, keeping it secure, running their ad campaigns and also producing
+              some of their content. One person, one style, less chaos.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section id="certifications" class="section">
+        <div class="section-inner reveal">
+          <div class="section-header">
+            <div class="section-kicker">Certification</div>
+            <h2 class="section-title">Verified learning</h2>
+            <p class="section-subtitle">
+              Official Cisco Networking Academy courses that support my practical experience.
+            </p>
+          </div>
+
+          <div class="cert-grid">
+            <article class="cert-card" data-tilt>
+              <div class="cert-name">IT Essentials: PC Hardware and Software</div>
+              <div class="cert-org">Cisco Networking Academy</div>
+              <div class="cert-date">Completed: 06 April 2022</div>
+              <!-- Link this to your real PDF file -->
+              <a href="certificates/IT_Essentials_Mohamed_Osama_Emara.pdf" class="cert-link" target="_blank" rel="noopener">
+                View certificate <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+
+            <article class="cert-card" data-tilt>
+              <div class="cert-name">Cybersecurity Essentials</div>
+              <div class="cert-org">Cisco Networking Academy</div>
+              <div class="cert-date">Completed: 17 October 2025</div>
+              <a href="certificates/Cybersecurity_Essentials_Mohamed_Osama_Emara.pdf" class="cert-link" target="_blank" rel="noopener">
+                View certificate <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+
+            <article class="cert-card" data-tilt>
+              <div class="cert-name">Ethical Hacker</div>
+              <div class="cert-org">Cisco Networking Academy</div>
+              <div class="cert-date">Completed: 22 October 2025</div>
+              <a href="certificates/Ethical_Hacker_Mohamed_Osama_Emara.pdf" class="cert-link" target="_blank" rel="noopener">
+                View certificate <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="section-inner reveal">
+          <div class="section-header">
+            <div class="section-kicker">Contact</div>
+            <h2 class="section-title">Let’s build something calm &amp; solid</h2>
+            <p class="section-subtitle">
+              Tell me a bit about your project — IT, media buying, content, or all three together.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card" data-tilt>
+              <p>
+                I’m available for freelance work, part‑time roles or longer‑term collaborations.
+                Send a message and I’ll reply with ideas, timelines and what I can realistically do for you.
+              </p>
+
+              <ul class="contact-list">
+                <li>
+                  <i class="fa-solid fa-envelope"></i>
+                  <!-- ضع إيميلك الحقيقي هنا -->
+                  <span>your-email@example.com</span>
+                </li>
+                <li>
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>
+                    <a href="https://wa.me/201092735323">01092735323 (WhatsApp)</a>
+                  </span>
+                </li>
+                <li>
+                  <i class="fa-solid fa-location-dot"></i>
+                  <span>Available for remote &amp; on‑site work (depending on location)</span>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" placeholder="Your full name" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="project-type">Project type</label>
+                  <select id="project-type" name="projectType" required>
+                    <option value="">Select one</option>
+                    <option value="it">Computer &amp; IT</option>
+                    <option value="media-buying">Media buying / ads</option>
+                    <option value="content">Photography / video editing</option>
+                    <option value="all">Mix of all</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="budget">Approx. budget (optional)</label>
+                  <input id="budget" name="budget" type="text" placeholder="Example: 3000 EGP / month" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Project details</label>
+                <textarea id="message" name="message" placeholder="Tell me about your goals, timeline and what you need." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                Send message
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <footer>
+      <div class="footer-inner">
+        <span>© <span id="year"></span> ENG Mohamed Osama Emara — Portfolio.</span>
+        <div class="footer-links">
+          <a href="#home">Back to top</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Dynamic year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile navigation toggle
+    const navToggle = document.querySelector(".nav-toggle");
+    const body = document.body;
+    const navLinks = document.querySelectorAll(".nav-link");
+
+    if (navToggle) {
+      navToggle.addEventListener("click", () => {
+        body.classList.toggle("nav-open");
+      });
+    }
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        body.classList.remove("nav-open");
+      });
+    });
+
+    // Smooth section highlighting on scroll
+    const sections = document.querySelectorAll("section[id]");
+    const navMap = {};
+
+    navLinks.forEach((link) => {
+      const id = link.getAttribute("href").replace("#", "");
+      navMap[id] = link;
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            if (navMap[id]) {
+              navLinks.forEach((l) => l.classList.remove("active"));
+              navMap[id].classList.add("active");
+            }
+          }
+        });
+      },
+      { threshold: 0.45 }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+
+    // Reveal animation
+    const revealEls = document.querySelectorAll(".reveal");
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    // Tilt / parallax effect on cards (mouse + touch)
+    const tiltElements = document.querySelectorAll("[data-tilt]");
+
+    tiltElements.forEach((el) => {
+      const maxRotate = 8; // degrees
+
+      const resetTilt = () => {
+        el.style.transform = "perspective(900px) translateY(0)";
+      };
+
+      resetTilt();
+
+      el.addEventListener("pointermove", (event) => {
+        const rect = el.getBoundingClientRect();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateY = ((x - centerX) / centerX) * maxRotate;
+        const rotateX = ((centerY - y) / centerY) * maxRotate;
+
+        el.style.transform =
+          "perspective(900px) rotateX(" +
+          rotateX.toFixed(2) +
+          "deg) rotateY(" +
+          rotateY.toFixed(2) +
+          "deg) translateY(-4px)";
+      });
+
+      ["pointerleave", "pointerup", "pointercancel"].forEach((type) => {
+        el.addEventListener(type, resetTilt);
+      });
+    });
+
+    // Scroll to top button
+    const scrollTopBtn = document.getElementById("scroll-top");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 500) {
+        scrollTopBtn.classList.add("visible");
+      } else {
+        scrollTopBtn.classList.remove("visible");
+      }
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Simple typing effect in hero
+    const roles = [
+      "IT Specialist",
+      "Media Buyer",
+      "Photographer",
+      "Video Editor"
+    ];
+
+    const typingSpan = document.querySelector(".typing-role");
+    const cursorSpan = document.querySelector(".cursor");
+    let roleIndex = 0;
+    let charIndex = 0;
+    let typing = true;
+
+    function typeLoop() {
+      if (!typingSpan) return;
+
+      const currentRole = roles[roleIndex];
+
+      if (typing) {
+        typingSpan.textContent = currentRole.substring(0, charIndex + 1);
+        charIndex++;
+        if (charIndex === currentRole.length) {
+          typing = false;
+          setTimeout(typeLoop, 1500);
+          return;
+        }
+      } else {
+        typingSpan.textContent = currentRole.substring(0, charIndex - 1);
+        charIndex--;
+        if (charIndex === 0) {
+          typing = true;
+          roleIndex = (roleIndex + 1) % roles.length;
+        }
+      }
+
+      setTimeout(typeLoop, typing ? 80 : 40);
+    }
+
+    if (typingSpan && cursorSpan) {
+      typeLoop();
+    }
+
+    // Fake contact "send" (front‑end only)
+    const contactForm = document.getElementById("contact-form");
+    const statusEl = document.getElementById("form-status");
+
+    if (contactForm && statusEl) {
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        // Simple validation
+        const name = contactForm.name.value.trim();
+        const email = contactForm.email.value.trim();
+        const message = contactForm.message.value.trim();
+
+        if (!name || !email || !message) {
+          statusEl.textContent = "Please fill in all required fields.";
+          statusEl.classList.remove("success");
+          statusEl.classList.add("error");
+          return;
+        }
+
+        // Here you can integrate with a real service (Formspree, backend, etc.)
+        contactForm.reset();
+        statusEl.textContent = "Thank you! Your message has been recorded. I will get back to you soon.";
+        statusEl.classList.remove("error");
+        statusEl.classList.add("success");
+      });
+    }
+  </script>
+</body>
+</html>
